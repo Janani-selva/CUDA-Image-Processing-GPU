@@ -111,7 +111,9 @@ int main()
 ```
 ## Input
 
-Color Image (.jpg)
+
+<img width="1693" height="929" alt="Input image" src="https://github.com/user-attachments/assets/713cf02f-24d3-4207-b594-3ca0976aafcb" />
+
 
 ## Output
 
